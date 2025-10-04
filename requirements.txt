@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+nltk
+spacy
+textblob
+datasets
+evaluate
+tqdm
+matplotlib
+seaborn
+
